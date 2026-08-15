@@ -1,3 +1,5 @@
+
+
 ---
 title: Lottie-Swift版本介绍及基本使用
 date: 2019-05-30 10:52:12
@@ -186,7 +188,7 @@ animationView.currentFrame = 65
 /// 设置`play`调用的循环行为。 默认为“playOnce”
 
 /// 定义动画循环行为
-public enum ottieLoopMode {
+public enum LottieLoopMode {
   /// 动画播放一次然后停止。
   case playOnce
   /// 动画将从头到尾循环直到停止。
@@ -443,7 +445,7 @@ public func play(fromFrame: AnimationFrameTime? = nil,
                    toFrame: AnimationFrameTime,
                    loopMode: LottieLoopMode? = nil,
                    completion: LottieCompletionBlock? = nil) { ... }                                  
-                   
+
 /// 停止
 public func stop() 
 /// 暂停
@@ -567,5 +569,3 @@ Lottie 本身不支持缓存机制，需要自己实现，目前暂时建议使�
 其他的内容，详见DEMO！！！
 
  [传送门](https://github.com/banxin/Swift_Lottie_Demo)
-
-
